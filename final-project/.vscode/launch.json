@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "src.com.parkandshop.Main",
+            "projectName": "ParkAndShop1_88ccd5a9"
+        },
+        {
+            "type": "java",
+            "name": "Run Owner Dashboard",
+            "request": "launch",
+            "mainClass": "src.com.parkandshop.view.owner.OwnerDashboard",
+            "vmArgs": "--module-path \"D:/Java2026/javafx-sdk-21.0.12/lib\" --add-modules javafx.controls,javafx.fxml,javafx.graphics,javafx.media,javafx.web"
+        }
+    ]
+}
